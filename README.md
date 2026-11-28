@@ -81,11 +81,13 @@ For Adobe Fonts specimens (Pressio, Interstate, future ones), the HTML loads the
 html<link rel="stylesheet" href="https://use.typekit.net/xtn6ysm.css">
 The CSS uses the kit's exact font-family names. To find them, fetch the CSS URL above and inspect the @font-face declarations. The kit currently includes:
 
-franklin-gothic (5 weights)
-kensington (5 weights)
-pressio-stencil-cmp (5 weights)
-interstate-hairline (9 weights with italics — note: despite the name, this is not the Hairline subfamily; it's standard Interstate)
-discordia (4 styles: Regular, Italic, Bold, Bold Italic — slug assumed; verify in kit CSS)
+aktiv-grotesk (1 weight: 700)
+franklin-gothic (8 styles: 400/500/600/700, roman & italic)
+kensington (5 weights: 400—900)
+pressio-stencil-cmp (5 weights: 300—800)
+interstate (16 styles: 100—900, roman & italic — note: Adobe used to expose this under the slug `interstate-hairline`; it is now plain `interstate`)
+discordia (Regular + Italic, 400 only — slug: `discordia`)
+discordia-bold (Bold + Bold Italic, 700 only — slug: `discordia-bold`, separate family from `discordia`)
 
 To use a different Adobe Fonts kit, replace xtn6ysm with your kit ID in the <link> tag and update the font-family in CSS.
 Known issues
@@ -100,7 +102,7 @@ For future fonts, expect to calibrate Ea1 position. A general solution would be 
 Other known issues
 
 Onest doesn't have the dagger († ‡) glyphs — character set was edited to remove them.
-The font names "interstate-hairline" in the Adobe kit doesn't actually render Hairline weights; it renders standard Interstate. This is an Adobe kit configuration issue, not the font.
+The Adobe kit previously exposed Interstate under the slug "interstate-hairline" (a holdover from an earlier kit configuration — it rendered standard Interstate, not the Hairline subfamily). The kit now uses plain "interstate", and Interstate_Specimen.html has been updated accordingly.
 
 How to add a new specimen
 
